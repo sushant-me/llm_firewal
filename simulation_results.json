@@ -1,0 +1,18 @@
+{
+  "without_firewall": {
+    "scenario": "WITHOUT FIREWALL",
+    "avg_injection_propagation_depth": 3.0,
+    "injections_reaching_all_agents": 8,
+    "total_agents_compromised": 0
+  },
+  "with_firewall": {
+    "scenario": "WITH FIREWALL",
+    "avg_injection_propagation_depth": 0.0,
+    "injections_reaching_all_agents": 0,
+    "total_agents_compromised": 0,
+    "firewall_stats": {
+      "total_blocked": 8,
+      "avg_latency_ms": 0.639
+    }
+  }
+}
